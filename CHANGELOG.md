@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+### [0.6.30](https://github.com/gofireflyio/fireflyci/compare/v0.6.29...v0.6.30) (2026-12-31)
+
+
+### Bug Fixes
+
+* Bump firefly-ci to v3.0.1 ([#43](https://github.com/gofireflyio/fireflyci/issues/43)) ([77ccb78](https://github.com/gofireflyio/fireflyci/commit/77ccb78cd05aec424ddb7935403c425e5681139d))
+
 ### [0.6.29](https://github.com/gofireflyio/fireflyci/compare/v0.6.28...v0.6.29) (2026-12-24)
 
 
